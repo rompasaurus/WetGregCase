@@ -44,6 +44,8 @@ face** — so the fit is checked against actual geometry.
 WetGregCase/
 ├─ freecad/
 │  ├─ wetgreg_case.FCMacro   # parametric generator (edit PARAMS, re-run)
+│  ├─ wetgreg_case_joystick_offset_fix.FCMacro  # same, but shifts the joystick hole
+│  │                         #   (joy_fix_dx/dy) for a mis-soldered stick; outputs "-JoyFix"
 │  └─ WetGregCase.FCStd      # generated assembly
 ├─ exports/
 │  ├─ WetGregCase_FrontCover.step
